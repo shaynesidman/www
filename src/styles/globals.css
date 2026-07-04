@@ -18,7 +18,7 @@
 }
 
 :root {
-    /* Fonts — change --font-primary here to swap the site-wide typeface */
+    /* Fonts */
     --font-primary: 'Geist Sans', sans-serif;
     --font-mono: 'Geist Mono', monospace;
     --font-secondary: 'Geist Sans', sans-serif;
