@@ -24,11 +24,11 @@
     --font-secondary: 'Geist Sans', sans-serif;
 
     /* Colors */
-    --bg-primary: #0f0f0f;
-    --bg-secondary: #252525;
-    --text-primary: #eaeaea;
-    --text-secondary: #888888;
-    --accent-primary: #5ae075;
+    --bg-primary: #E8E2D9;
+    --bg-secondary: #DDD5C7;
+    --text-primary: #21201C;
+    --text-secondary: #63635E;
+    --accent-primary: #A0522D;
 }
 
 /* Site-wide classes */
