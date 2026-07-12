@@ -24,8 +24,8 @@ const postsByMonth = posts.reduce((groups, post) => {
         <h2 class="text-4xl">Blog</h2>
         <div class="space-y-8">
             {Object.entries(postsByMonth).map(([month, monthPosts]) => (
-                <section class="text-xl">
-                    <p>{month}</p>
+                <section>
+                    <p class="text-xl">{month}</p>
                     <ul>
                         {monthPosts.map(post => (
                             <li class="space-y-3">
