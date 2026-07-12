@@ -1,18 +1,18 @@
 ---
-import meImage from "/public/me.jpeg"
+import meImage from "/public/me.jpeg";
+import AllProjects from "./AllProjects.astro";
 ---
 
 <section id="introduction">
-    <div class="flex flex-col gap-2 justify-center">
+    <div class="flex flex-col gap-4 justify-center">
         <img src={meImage.src} alt="me" class="h-54 w-54 aspect-square rounded-full object-cover self-center" />
         <div class="flex flex-col-reverse sm:flex-row justify-between items-center gap-8 sm:gap-16">
             <div class="flex flex-col gap-4">
                 <h1 class="font-semibold">Hi, I'm <span class="text-[var(--accent-primary)]">Shayne</span></h1>
-                <p class="">I'm a Software Engineer @ <a href="https://www.teradyne.com" class="text-[var(--accent-primary)] hover:underline">Teradyne</a> that also enjoys soccer, reading, skiing, and COD Zombies.</p>
+                <p>I'm a Software Engineer @ <a href="https://www.teradyne.com" class="text-[var(--accent-primary)] hover:underline">Teradyne</a> that also enjoys soccer, reading, skiing, and COD Zombies.</p>
             </div>
         </div>
-        <div>
-            <p>Want to get in contact? Shoot me an email at <a href="mailto:shaynesidman@gmail.com" class="hover:underline">shaynesidman@gmail.com</a>.</p>
-        </div>
+        <p>Want to get in contact? Shoot me an email at <a href="mailto:shaynesidman@gmail.com" class="hover:underline">shaynesidman@gmail.com</a>.</p>
+        <AllProjects />
     </div>
 </section>

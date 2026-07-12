@@ -1,20 +1,18 @@
 ---
-import Project from "./Project.astro";
 import projects from "../data/projects.json";
 ---
 
-<section id="projects">
-    <div class="h-full w-full flex flex-col gap-6">
+<div class="mt-16">
+    <h2 class="font-semibold">Projects</h2>
+    <ul class="ml-2">
         {projects.map(project => (
-            <Project
-                title={project.title}
-                deploymentLink={project.deploymentLink}
-                repoLink={project.repoLink}
-                description={project.description}
-                time={project.time}
-                status={project.status}
-                tech={project.tech}
-            />
-        ))}          
-    </div>
-</section>
+            <li class="my-2">
+                {project.deploymentLink || project.repoLink ? 
+                    <a href={project.deploymentLink ?? project.repoLink}>- <span class="hover:underline font-semibold">{project.title}</span>: </a> :
+                    <span>- <span class="font-semibold">{project.title}</span>: </span>
+                }
+                <span>{project.description}</span>
+            </li>
+        ))}
+    </ul>
+</div>

@@ -14,7 +14,7 @@
         "repoLink": "https://github.com/JumboCode/mhd",
         "description": "A data visualization-focused web application for the Massachusetts Historical Society to expand their program. Led as a Tech Lead.",
         "time": "2026",
-        "status": "Ongoing",
+        "status": "Done",
         "tech": ["React", "Next.js", "PostgreSQL", "Node.js", "Drizzle", "Neon", "D3.js", "MapLibre"]
     },
     {
@@ -23,7 +23,7 @@
         "repoLink": "https://github.com/zack-white/jumbohack2025",
         "description": "Beginning as a Hackathon project in spring of 2025, JumboMap has now evolved into a product for Tufts University to make on-campus events more accessible through the use of an interactive map and custom user and admin flows.",
         "time": "2026",
-        "status": "Ongoing",
+        "status": "Done",
         "tech": ["React", "Next.js", "PostgreSQL", "Node.js", "Neon"]
     },
     {

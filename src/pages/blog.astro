@@ -20,21 +20,24 @@ const postsByMonth = posts.reduce((groups, post) => {
 }, {} as Record<string, typeof posts>);
 ---
 <PageLayout>
-    <div class="space-y-8">
-        {Object.entries(postsByMonth).map(([month, monthPosts]) => (
-            <section class="text-xl">
-                <p>{month}</p>
-                <ul>
-                    {monthPosts.map(post => (
-                        <li class="space-y-3">
-                            <div class="flex items-center gap-3">
-                                <a href={`/blog/${post.id}`} class="underline">{post.data.title}</a>
-                                <p>({post.data.pubDate.getDate()})</p>
-                            </div>
-                        </li>
-                    ))}
-                </ul>
-            </section>
-        ))}
+    <div class="flex flex-col gap-8">
+        <h2 class="text-4xl">Blog</h2>
+        <div class="space-y-8">
+            {Object.entries(postsByMonth).map(([month, monthPosts]) => (
+                <section class="text-xl">
+                    <p>{month}</p>
+                    <ul>
+                        {monthPosts.map(post => (
+                            <li class="space-y-3">
+                                <div class="flex items-center gap-3">
+                                    <a href={`/blog/${post.id}`} class="underline">{post.data.title}</a>
+                                    <p>({post.data.pubDate.getDate()})</p>
+                                </div>
+                            </li>
+                        ))}
+                    </ul>
+                </section>
+            ))}
+        </div>
     </div>
 </PageLayout>
