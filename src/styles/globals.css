@@ -28,7 +28,7 @@
     --bg-secondary: #DDD5C7;
     --text-primary: #21201C;
     --text-secondary: #63635E;
-    --accent-primary: #21201C;
+    --accent-primary: oklch(90.1% 0.058 230.902);
 }
 
 /* Site-wide classes */
@@ -106,7 +106,6 @@ body {
     line-height: 1.75;
 }
 .prose a {
-    color: var(--accent-primary);
     text-decoration: underline;
 }
 .prose a:hover {
