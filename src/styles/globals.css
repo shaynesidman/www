@@ -50,6 +50,10 @@ body {
     background-color: var(--bg-primary);
 }
 
+li {
+    list-style-type: "-";
+}
+
 /* Component-specific CSS classes */
 .slide-from-left {
     animation: slideFromLeft 0.6s ease-out forwards;

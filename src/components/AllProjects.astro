@@ -8,8 +8,8 @@ import projects from "../data/projects.json";
         {projects.map(project => (
             <li class="my-2">
                 {project.deploymentLink || project.repoLink ? 
-                    <a href={project.deploymentLink ?? project.repoLink}>- <span class="hover:underline font-semibold">{project.title}</span>: </a> :
-                    <span>- <span class="font-semibold">{project.title}</span>: </span>
+                    <a href={project.deploymentLink ?? project.repoLink}><span class="hover:underline font-semibold">{project.title}</span>: </a> :
+                    <span><span class="font-semibold">{project.title}</span>: </span>
                 }
                 <span>{project.description}</span>
             </li>
