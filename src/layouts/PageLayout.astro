@@ -14,8 +14,8 @@ import { ClientRouter } from 'astro:transitions';
         <ClientRouter />
     </head>
     <body class="min-h-screen">
-        <div>
-			<div class="bg-[var(--bg-primary)] max-w-4xl ml-4 flex gap-16">
+        <div class="w-full flex flex-col items-center">
+			<div class="bg-[var(--bg-primary)] w-3xl ml-4 flex flex-col gap-16">
 				<NavBar />
 				<main class="flex-1 mt-24">
 					<slot />
