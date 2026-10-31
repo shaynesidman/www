@@ -1,0 +1,15 @@
+---
+import projects from "../data/projects.json";
+import Project from "./Project.astro";
+---
+
+<section>
+    <div class="my-12">
+        <h2 class="font-mono text-sm text-[var(--text-secondary)] mb-8">FEATURED PROJECTS</h2>
+        <div class="flex flex-col gap-4">
+            {projects.map(project => (
+                project.show && <Project project={project} />
+            ))}
+        </div>
+    </div>
+</section>

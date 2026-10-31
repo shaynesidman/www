@@ -1,5 +1,6 @@
 [
     {
+        "show": true,
         "title": "commit-mog",
         "deploymentLink": "https://commit-mog.shaynesidman.com",
         "repoLink": "https://github.com/shaynesidman/commit-mog",
@@ -9,6 +10,7 @@
         "tech": ["React", "Vite", "Flask", "GitHub API", "AWS Lambda", "Amazon API Gateway", "AWS SAM"]
     },
     {
+        "show": true,
         "title": "MHD",
         "deploymentLink": "https://masshistday.vercel.app",
         "repoLink": "https://github.com/JumboCode/mhd",
@@ -18,6 +20,7 @@
         "tech": ["React", "Next.js", "PostgreSQL", "Node.js", "Drizzle", "Neon", "D3.js", "MapLibre"]
     },
     {
+        "show": true,
         "title": "JumboMap",
         "deploymentLink": "https://tufts-jumbomap.vercel.app",
         "repoLink": "https://github.com/zack-white/jumbohack2025",
@@ -27,8 +30,9 @@
         "tech": ["React", "Next.js", "PostgreSQL", "Node.js", "Neon"]
     },
     {
+        "show": false,
         "title": "MTA Station Board",
-        "deploymentLink": "",
+        "deploymentLink": null,
         "repoLink": "https://github.com/thevedantmodi/stand-clear-board",
         "description": "A 64x32 LED matrix board that displays live arrivals and departures for both inbound and outbound trains to and from a user-selected set of lines and stations.",
         "time": "2026",
@@ -36,6 +40,7 @@
         "tech": ["C", "Embedded Systems", "SPI", "UART"]
     },
     {
+        "show": true,
         "title": "PingPoint",
         "deploymentLink": "https://pingpoint-three.vercel.app/dashboard",
         "repoLink": "https://github.com/zack-white/pingpoint",
@@ -45,6 +50,7 @@
         "tech": ["React", "Next.js", "FastAPI", "Node.js", "Anthropic API", "Raspberry Pi 5", "Server-Sent Events", "Scapy", "Nmap"]
     },
     {
+        "show": false,
         "title": "RunTracer",
         "deploymentLink": "https://run-tracer.shaynesidman.com",
         "repoLink": "https://github.com/shaynesidman/run-tracer",
@@ -54,53 +60,59 @@
         "tech": ["React", "Next.js", "PostgreSQL", "Node.js", "Drizzle", "Neon", "mapbox"]
     },
     {
+        "show": false,
         "title": "Rock Band Implementation",
-        "deploymentLink": "",
-        "repoLink": "",
+        "deploymentLink": null,
+        "repoLink": null,
         "description": "An implementation of Rock Band created in SystemVerilog on an FPGA, with input sent from a Rock Band guitar to the FPGA wirelessly. The game was displayed on a screen and state was updated from the FPGA through a VGA cable.",
         "time": "2025",
         "status": "Done",
         "tech": ["SystemVerilog", "FPGA"]
     },
     {
+        "show": false,
         "title": "File Copy",
-        "deploymentLink": "",
-        "repoLink": "",
+        "deploymentLink": null,
+        "repoLink": null,
         "description": "A UDP-based distributed file transfer system that reliably copies directories between client and server machines despite network and disk failures, emphasizing the end-to-end principle and idempotency.",
         "time": "2025",
         "status": "Done",
         "tech": ["C++", "UDP"]
     },
     {
+        "show": false,
         "title": "Market Updates",
-        "deploymentLink": "",
-        "repoLink": "",
+        "deploymentLink": null,
+        "repoLink": null,
         "description": "A project developed for my 2025 summer internship at Shepherd Financial Partners that fetches the most recent market news, current events, and more to create a digestible weekly summary so that the firm can better serve and inform their clients.",
         "time": "2025",
         "status": "Done",
         "tech": ["React", "Next.js", "PostgreSQL", "Neon", "Node.js", "Clerk", "Perplexity AI API"]
     },
     {
+        "show": false,
         "title": "Hybrid search feature",
-        "deploymentLink": "",
-        "repoLink": "",
+        "deploymentLink": null,
+        "repoLink": null,
         "description": "As a part of my 2024 summer internship at ACE ABA Software System, I implemented a hybrid search feature in Python that combines the results of a semantic search, a keyword search, and a cross-encoder model to return semantically and lexically similar results in a database of lessons.",
         "time": "2024",
         "status": "Done",
         "tech": ["Python", "PostgreSQL", "DBeaver", "Jira"]
     },
     {
+        "show": false,
         "title": "Retrieval-Augmented Generation (RAG) pipeline",
-        "deploymentLink": "",
-        "repoLink": "",
+        "deploymentLink": null,
+        "repoLink": null,
         "description": "As another part of my summer 2024 internship, I created an RAG pipeline and combined it with prompt engineering to contextualize an LLM's responses with an external knowledge base.",
         "time": "2024",
         "status": "Done",
         "tech": ["Python", "PostgreSQL", "DBeaver", "Jira"]
     },
     {
+        "show": false,
         "title": "Somerville Museum",
-        "deploymentLink": "",
+        "deploymentLink": null,
         "repoLink": "https://github.com/JumboCode/somerville-museum",
         "description": "Worked in a team to create a web application for the Somerville Museum to keep track of their inventory of clothing for historical re-enactments.",
         "time": "2024",
@@ -108,8 +120,9 @@
         "tech": ["React", "Next.js", "PostgreSQL", "Node.js", "Neon", "Clerk"]
     },
     {
+        "show": false,
         "title": "Emerald Necklace Conservancy",
-        "deploymentLink": "",
+        "deploymentLink": null,
         "repoLink": "https://github.com/JumboCode/emerald-necklace-conservancy",
         "description": "Worked in a team to create a web application for the Emerald Necklace Conservancy around Boston to display information about the landmarks and parks that make it up.",
         "time": "2023",
