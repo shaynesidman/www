@@ -19,9 +19,9 @@
 
 :root {
     /* Fonts */
-    --font-primary: 'Geist Sans', sans-serif;
+    --font-primary: 'Geist', sans-serif;
     --font-mono: 'Geist Mono', monospace;
-    --font-secondary: 'Geist Sans', sans-serif;
+    --font-secondary: 'Geist', sans-serif;
 
     /* Colors */
     --bg-primary: #FCFAF6;
@@ -34,6 +34,14 @@
 
     --accent-primary: #2563EB;
     --accent-secondary: #EBF2FE;
+}
+
+@theme inline {
+  --color-bg-primary: var(--bg-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-border-primary: var(--border-primary);
+  --color-accent-primary: var(--accent-primary);
+  --color-accent-secondary: var(--accent-secondary);
 }
 
 /* Site-wide classes */
