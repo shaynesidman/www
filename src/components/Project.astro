@@ -12,7 +12,7 @@ const { project } = Astro.props;
         <div>
             <p class="text-[var(--text-secondary)] text-sm">{project.description}</p>
         </div>
-        <div class="flex gap-2 overflow-scroll">
+        <div class="flex gap-2 flex-wrap">
             {project.tech.map((t: string) => (
                 <p class="text-[var(--accent-primary)] font-mono text-xs bg-accent-secondary px-2 py-1 rounded-md text-nowrap">{t}</p>
             ))}

@@ -8,14 +8,14 @@ import { ClientRouter } from 'astro:transitions';
     <head>
         <meta charset="utf-8" />
         <link rel="icon" type="image/svg+xml" href="/favicon.ico" />
-        <meta name="viewport" content="width=device-width" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="generator" content={Astro.generator} />
         <title>Shayne Sidman | Full Stack Developer</title>
         <ClientRouter />
     </head>
     <body class="min-h-screen">
         <div class="w-full flex flex-col items-center">
-			<div class="bg-[var(--bg-primary)] w-3xl flex flex-col">
+			<div class="bg-[var(--bg-primary)] w-full max-w-3xl px-6 flex flex-col">
 				<NavBar />
 				<main class="flex-1 mt-24 divide-y divide-[var(--border-primary)]">
 					<slot />
