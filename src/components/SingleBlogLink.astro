@@ -1,0 +1,13 @@
+---
+const { post } = Astro.props;
+---
+
+<div class="w-full flex gap-4">
+    <div class="w-1/3">
+        <p class="font-mono text-sm text-[var(--text-secondary)]">{post.data.pubDate.toLocaleDateString()}</p>
+    </div>
+    <div>
+        <a href={`/blog/${post.id}`} class="text-[var(--text-primary)] font-semibold hover:underline">{post.data.title}</a>
+        <h4 class="text-[var(--text-secondary)]">{post.data.description}</h4>
+    </div>
+</div>

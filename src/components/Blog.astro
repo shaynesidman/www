@@ -1,0 +1,19 @@
+---
+import SingleBlogLink from "./SingleBlogLink.astro";
+import { getCollection } from "astro:content";
+
+const posts = (await getCollection("blog")).sort(
+    (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+);
+---
+
+<section>
+    <div class="my-12">
+        <h2 class="font-mono text-sm text-[var(--text-secondary)] mb-8">WRITING</h2>
+        <div class="flex flex-col gap-4">
+            {posts.map((post, index) => (
+                <SingleBlogLink post={post} index={index + 1} />
+            ))}
+        </div>
+    </div>
+</section>
